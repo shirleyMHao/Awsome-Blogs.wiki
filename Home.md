@@ -1,8 +1,5 @@
 # Awsome Blogs
 
-***
-
-
 1. 张云龙: https://github.com/fouber/blog
 2. smashing: https://www.smashingmagazine.com/tag/javascript/
 3. 夏天的森林: http://www.cnblogs.com/sharpxiajun/
